@@ -267,18 +267,11 @@ I'm always open to **interesting projects, technical discussions, collaboration 
 
 ---
 
-<picture>
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/Lufine/Lufine/output/github-contribution-grid-snake-dark.svg"
-  />
-
-  <img
-    src="https://raw.githubusercontent.com/Lufine/Lufine/output/github-contribution-grid-snake.svg"
-    alt="GitHub Contribution Snake"
-    width="100%"
-  />
-</picture>
+<img
+  src="https://raw.githubusercontent.com/Lufine/Lufine/output/github-contribution-grid-snake-dark.svg"
+  alt="GitHub Contribution Snake"
+  width="100%"
+/>
 
 ---
 
